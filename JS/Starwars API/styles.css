@@ -1,0 +1,16 @@
+.card {
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+    border: 3px solid black;
+    flex: 1 1 250px;
+    background-color: antiquewhite;
+}
+
+.card h1 {margin-top:  0; font-size: 1.5 rem;}
+.card h3 {margin:  12px; font-size: 0.85 rem;}
+body { font-family: system-ui, sans-serif; padding: 20px; }
+.flexboxLayout
+{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
