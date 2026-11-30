@@ -2,6 +2,10 @@
 function CreateATodoListCategory()
 {
     let listName = document.getElementById("todoListName").value;
+
+    if(!listName)
+        return;
+
     let listContainer = document.getElementById("todoListContainer");
 
     let newTodoCategory = document.createElement("ul");
@@ -9,6 +13,10 @@ function CreateATodoListCategory()
 
     let newTodoList = document.createElement("li");
     newTodoList.className = "todoList";
+
+    let newUL = document.createElement("ul");
+    newUL.className = "todos";
+
 
     let newTodoInput = document.createElement("input");
     newTodoInput.className = "listTitle";
@@ -20,7 +28,7 @@ function CreateATodoListCategory()
 
 
     createTodoButton.addEventListener("click", () => {
-        CreateATodo(newTodoList);
+        CreateATodo(newUL);
     })
 
 
@@ -29,6 +37,7 @@ function CreateATodoListCategory()
     listContainer.appendChild(newTodoCategory);
     newTodoCategory.appendChild(newTodoList);
     newTodoList.append(createTodoButton);
+    newTodoList.append(newUL);
 }
 
 function CreateATodo(ListName)

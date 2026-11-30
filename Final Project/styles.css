@@ -6,6 +6,12 @@
     justify-content: center;
 }
 
+.todoCheckBox:checked + .todoName
+{
+    text-decoration: line-through;
+    color: red;
+}
+
 input
 {
     margin: 10px;
