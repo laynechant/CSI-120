@@ -38,6 +38,8 @@ function CreateATodoListCategory()
     newTodoCategory.appendChild(newTodoList);
     newTodoList.append(createTodoButton);
     newTodoList.append(newUL);
+
+
 }
 
 function CreateATodo(ListName)
@@ -47,11 +49,19 @@ function CreateATodo(ListName)
     let TodoCheckbox = document.createElement("input");
     TodoCheckbox.type = "checkbox";
     TodoCheckbox.className = "todoCheckBox";
+    TodoCheckbox.id = "todoCheckBox";
     // use this in css so i can style when a thing is done and cross it out
     TodoCheckbox.value = "done";
 
+
+
     let TodoName = document.createElement("input");
     TodoName.className = "todoName";
+
+    TodoCheckbox.addEventListener("change", () =>
+    {
+        TodoName.disabled = TodoCheckbox.checked;
+    })
 
     todo.appendChild(TodoCheckbox);
     todo.appendChild(TodoName);
@@ -118,7 +128,11 @@ function SearchTodos(searchedName, todoList)
     }
 }
 
-
 // Todo: clear the input field when the change event fires - maybe just clear it in the called func
 
 document.getElementById("todoListName").addEventListener("change", CreateATodoListCategory);
+
+document.getElementById("todoListName").addEventListener("focus", ()=>
+{
+    document.getElementById("todoListName").value = "";
+})
