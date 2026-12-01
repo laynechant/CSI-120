@@ -8,20 +8,43 @@
     justify-content: center;
 }
 
+.todoCategory
+{
+    border: 3px solid black;
+    border-radius: 8px;
+    background-color: maroon;
+}
+
 .todoCheckBox:checked + .todoName
 {
     text-decoration: line-through;
     color: red;
 }
 
+.createTodo:hover
+{
+    box-shadow: 0px 0px 12px 4px rgba(0, 0, 0, 0.74);
+}
+
+.deleteTodo:hover
+{
+    box-shadow: 0px 0px 12px 4px rgba(0, 0, 0, 0.74);
+}
+
 input
 {
     margin: 10px;
     border-radius: 8px;
+    background-color:lightgray;
 }
 
+input:focus
+{
+    border-color: #0057ff;
+    outline: none;
+}
 ul
 {
-
+    padding: 0;
     list-style-type: none;
 }
