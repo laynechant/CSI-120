@@ -1,1 +1,1 @@
-The Project I chose to work on was the Todo List
+The Project I chose to work on was the Todo List. To make a Todo Category name it in the  first input field. Under that category you can then add Todo items to it. To remove them simply click the x button associated with it, to mark them as done click the checkbox. Once you name a todo you can rename it by clicking back into the input field. To search for a todo use the search bar this shows the todos that contain the keywords for any of the tasks you named.
